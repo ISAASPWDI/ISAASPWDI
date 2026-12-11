@@ -21,7 +21,7 @@
 <img src="https://img.shields.io/github/followers/ISAASPWDI?style=flat-square&label=followers&color=1f6feb&logo=github&logoColor=ffffff" alt="GitHub followers"/>
 <img src="https://komarev.com/ghpvc/?username=ISAASPWDI&style=flat-square&color=1f6feb&label=profile+views" alt="Profile views"/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ISAASPWDI&bg_color=00000000&color=58a6ff&line=58a6ff&point=e6edf3&area_color=58a6ff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=ISAASPWDI&bg_color=ffffff&color=0969da&line=0969da&point=1f2328&area_color=0969da&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="GitHub contribution activity"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"/><img src="assets/telemetry.svg" width="97%" alt="Contribution telemetry"/></picture>
 
 </div>
 
